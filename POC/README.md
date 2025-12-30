@@ -8,7 +8,6 @@ We trained small, fast models suitable for edge deployment, and used them inside
 
 This Proof of Concept (POC) demonstrates an agentic AI-powered IoT security system designed to protect home users from cyber attacks. The system leverages autonomous threat detection, deception technologies (honeypots/honeytokens), real-time response, and edge-based firewall + monitoring capabilities.
 
-The POC is built upon the existing A.D.E.P.T. 2.0 architecture from the Genesis-Hackathon-2025, adapted for the consumer IoT security problem statement.
 
 ## Key Components
 
