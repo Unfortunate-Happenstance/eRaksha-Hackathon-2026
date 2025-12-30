@@ -1,0 +1,56 @@
+{
+  "accuracy": 0.99245,
+  "f1_score": 0.6442873969375736,
+  "precision": 0.9715808170515098,
+  "recall": 0.4819383259911894,
+  "auc": 0.9379910911162247,
+  "confusion_matrix": [
+    [
+      78849,
+      16
+    ],
+    [
+      588,
+      547
+    ]
+  ],
+  "best_params": {
+    "n_estimators": 152,
+    "learning_rate": 0.08507756716525493,
+    "max_depth": 8,
+    "num_leaves": 56,
+    "min_child_samples": 41,
+    "min_child_weight": 0.005849201574272507,
+    "reg_alpha": 3.6864515720661137e-06,
+    "reg_lambda": 0.040194022838567926,
+    "subsample": 0.8434081241488731,
+    "colsample_bytree": 0.704169267453705,
+    "subsample_freq": 3,
+    "scale_pos_weight": 19.580544284650806,
+    "objective": "binary",
+    "metric": "binary_logloss",
+    "boosting_type": "gbdt",
+    "random_state": 42,
+    "verbose": -1,
+    "device": "gpu",
+    "gpu_platform_id": 0,
+    "gpu_device_id": 0
+  },
+  "feature_importance": {
+    "pro_id": "0",
+    "sys_call": "5",
+    "event_id": "7",
+    "hour": "0",
+    "day_of_month": "1",
+    "file_id": "7",
+    "syscall_frequency": "6",
+    "process_id_activity": "16",
+    "event_id_frequency": "0",
+    "is_weekend": "0",
+    "is_night": "0",
+    "is_working_hours": "1",
+    "hour_activity_level": "7",
+    "night_attack": "1",
+    "weekend_attack": "0"
+  }
+}

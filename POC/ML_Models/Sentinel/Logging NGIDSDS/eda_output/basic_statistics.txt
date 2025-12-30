@@ -1,0 +1,9 @@
+total_samples: 4950000
+attack_samples: 70246
+normal_samples: 4879754
+attack_rate: 0.014191111111111111
+unique_processes: 93
+unique_paths: 93
+unique_sys_calls: 93
+date_range: 2016-03-11 02:45:01 to 2016-03-16 19:45:19
+files_processed: 99

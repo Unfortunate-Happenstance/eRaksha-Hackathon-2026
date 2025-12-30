@@ -1,0 +1,12 @@
+{
+  "model_type": "Neural Network (MLPClassifier)",
+  "dataset": "CICIDS",
+  "task": "Multi-class Network Attack Classification",
+  "accuracy": 0.9788437872317476,
+  "f1_score": 0.9753261365903235,
+  "training_time": 418.0370976924896,
+  "num_classes": 15,
+  "sample_size": 1019792,
+  "feature_count": 47,
+  "architecture": "256-128-64 neurons, ReLU activation, Adam optimizer"
+}

@@ -1,0 +1,11 @@
+{
+  "model_type": "Simple Ensemble (CatBoost + XGBoost + LightGBM + NN Meta)",
+  "dataset": "NGIDS-DS",
+  "task": "Multi-class Attack Classification",
+  "accuracy": 0.9844,
+  "f1_score": 0.9766613182826044,
+  "training_time": 13.197211742401123,
+  "num_classes": 42,
+  "sample_size": 50000,
+  "feature_count": 8
+}

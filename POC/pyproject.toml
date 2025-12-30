@@ -1,0 +1,22 @@
+[project]
+name = "ml-model-training"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "catboost>=1.2.8",
+    "eli5>=0.16.0",
+    "imbalanced-learn>=0.12.4",
+    "lightgbm>=4.6.0",
+    "lime>=0.2.0.1",
+    "matplotlib>=3.9.4",
+    "numba>=0.53.1",
+    "numpy>=2.0.2",
+    "optuna>=4.5.0",
+    "pandas>=2.3.2",
+    "scikit-learn>=1.6.1",
+    "seaborn>=0.13.2",
+    "shap>=0.46.0",
+    "xgboost>=2.1.4",
+]

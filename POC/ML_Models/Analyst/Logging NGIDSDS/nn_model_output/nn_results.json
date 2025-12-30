@@ -1,0 +1,12 @@
+{
+  "model_type": "Neural Network (MLPClassifier)",
+  "dataset": "NGIDS-DS",
+  "task": "Multi-class Attack Classification",
+  "accuracy": 0.3099866449028046,
+  "f1_score": 0.2040046286696666,
+  "training_time": 7.603318691253662,
+  "num_classes": 54,
+  "sample_size": 101084,
+  "feature_count": 8,
+  "architecture": "128-64-32 neurons, ReLU activation, Adam optimizer"
+}

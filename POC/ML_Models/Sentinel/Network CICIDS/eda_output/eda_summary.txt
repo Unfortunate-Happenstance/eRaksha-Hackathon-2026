@@ -1,0 +1,12 @@
+CICIDS Dataset EDA Summary Report
+==================================================
+
+total_samples: 2830743
+benign_samples: 2273097
+attack_samples: 557646
+attack_rate: 0.19699633629757277
+total_features: 48
+numeric_features: 20
+temporal_features: 2
+target_feature: 1
+data_quality_issues: {'null_values': np.int64(1358), 'infinite_values': np.int64(4376)}
