@@ -74,8 +74,3 @@ The system is based on the A.D.E.P.T. 2.0 framework with agents:
 
 - Integration with Home Assistant for full automation.
 - Generative honeypots using LLMs.
-- Gamified user interface with "Net-Pet".
-
-## References
-
-Based on IDEATION.md and existing Genesis-Hackathon-2025 materials.
